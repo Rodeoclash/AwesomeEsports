@@ -16,6 +16,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Insights](https://insights.gg/) - Comment on VODs and capture footage
 - [SquadOV](https://www.squadov.gg/) - Platform to record, watch and share gaming moments with friends.
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
+- [Press Tab](https://presstab.gg) - Live scores, streams and prediction market prices for CS2, League of Legends, Valorant and Dota 2 matches, with free tournament pick'ems.
 
 ## Development tools
 - [Overwolf](https://www.overwolf.com/) - Platform for building in app tools. Can capture events out of games. Plagued with accusations of triggering cheat detection.
