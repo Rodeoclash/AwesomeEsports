@@ -16,6 +16,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Insights](https://insights.gg/) - Comment on VODs and capture footage
 - [SquadOV](https://www.squadov.gg/) - Platform to record, watch and share gaming moments with friends.
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
+- [Ceshousu Reflex & Aim Bench](https://ceshousu.com/en/reaction-time-test/) - Free browser visual/audio reaction time, peripheral vision, mouse accuracy, and tracking aim drills without downloads.
 
 ## Development tools
 - [Overwolf](https://www.overwolf.com/) - Platform for building in app tools. Can capture events out of games. Plagued with accusations of triggering cheat detection.
