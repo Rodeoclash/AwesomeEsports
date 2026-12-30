@@ -11,7 +11,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [moments](https://steelseries.com/gg/moments) - Video capture software built by a hardware company for some reason
 
 ## Online tools
-- [Vodon Online](https://online.vodon.gg/) - Tool to build video game guides off video footage
+- [Vodon](https://www.vodon.app) - Website for uploading gameplay videos and getting comments on them
 - [FileYeet](https://www.fileyeet.io/) - File sharing tool that can be used to receive video files from players.
 - [Insights](https://insights.gg/) - Comment on VODs and capture footage
 - [SquadOV](https://www.squadov.gg/) - Platform to record, watch and share gaming moments with friends.
