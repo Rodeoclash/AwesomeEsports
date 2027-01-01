@@ -16,6 +16,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Spectate Esports](https://spectateesports.live/) - Free site for watching esports replays and VODs across 13 games without spoilers
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
 - [Press Tab](https://presstab.gg) - Live scores, streams and prediction market prices for CS2, League of Legends, Valorant and Dota 2 matches, with free tournament pick'ems.
+- [ReflexTimer](https://reflextimer.com/) - Six free browser tests, including reaction time, aim and clicking speed, with personal records and shareable friend challenges.
 
 ## Development tools
 - [Overwolf](https://www.overwolf.com/) - Platform for building in app tools. Can capture events out of games. Plagued with accusations of triggering cheat detection.
