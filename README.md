@@ -12,10 +12,8 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 
 ## Online tools
 - [Vodon](https://www.vodon.app) - Website for uploading gameplay videos and getting comments on them
-- [FileYeet](https://www.fileyeet.io/) - File sharing tool that can be used to receive video files from players.
 - [Insights](https://insights.gg/) - Comment on VODs and capture footage
 - [Spectate Esports](https://spectateesports.live/) - Free site for watching esports replays and VODs across 13 games without spoilers
-- [SquadOV](https://www.squadov.gg/) - Platform to record, watch and share gaming moments with friends.
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
 - [Press Tab](https://presstab.gg) - Live scores, streams and prediction market prices for CS2, League of Legends, Valorant and Dota 2 matches, with free tournament pick'ems.
 
@@ -32,7 +30,6 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 
 ## Websites
 - [Twitch](https://www.twitch.tv/) - Live streaming of games, many esports players will also stream
-- [Champria](https://champria.gg/landing) - Hard to tell exactly what they do, seems you can create scrims but also complete challenges that have payouts.
 - [Disboard](https://disboard.org/) - Find discord servers
 - [FaceIt](https://www.faceit.com/en) - Seems to be a match making client system
 
@@ -41,9 +38,6 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 #### Oceania
 - [EsportsAustralia](https://www.reddit.com/r/esportsaustralia/) - Esports subreddit focused on Australia
 - [NZGaming](https://www.reddit.com/r/nzgaming/) - Esports and general gaming news with a focus on NZ
-
-## Discord
-- [Vodon](https://discord.gg/EaJdhHtZEk) - For discussion of the Vodon set of esports tools.
 
 ## Websites
 - [Liquipedia](https://liquipedia.net/) - Wiki about everything esports, part of Team Liquid
@@ -86,15 +80,13 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Apexrollouts](https://www.reddit.com/r/Apexrollouts/) - Dedicated to improving at movement in Apex Legends
 
 #### Websites
-- [Apex Legends](https://www.ea.com/en-au/games/apex-legends) - Battle royal hero shooter
-- [Apex Fundamentalists](https://apexfundamentalists.com/) - In-depth guides to Apex Legends
+- [Apex Legends](https://www.ea.com/games/apex-legends/apex-legends) - Battle royal hero shooter
 - [apexlegendsapi](https://apexlegendsapi.com/) - Unofficial API for Apex Legends
 
 #### Discord
 - [ApexLegends](https://discord.gg/ApexLegends) - Official Discord server
-- [Apex Fundamentalists](https://discord.com/invite/PnfcdQZ8ry) - Companion Discord to the website, discuss indepth strategy and tactics for Apex Legends.
 - [Apex Legends OCE](https://discord.com/invite/NxhCGeK) - Apex Legends OCE
-- [ApexUniversity Discord](https://discord.com/invite/apexuniversity) - Companion Discord for the ApexUniversity subreddit
+- [ApexUniversity Discord](https://discord.com/servers/r-apexuniversity-545383814495731713) - Companion Discord for the ApexUniversity subreddit
 
 #### Twitter
 - [playapex](https://twitter.com/playapex) - Offical Twitter account
@@ -105,14 +97,13 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 
 #### Websites
 - [Halowaypoint](https://www.halowaypoint.com/en-au) - Homepage
-- [HaloGG](https://halo.gg/) - Offical Halo page with a focus on esports
+- [HaloGG](https://www.halowaypoint.com/esports) - Offical Halo page with a focus on esports
 - [Halo Liquipedia](https://liquipedia.net/halo/Main_Page) - Specific Halo page on liquipedia, lists tournament results, upcoming matches, teams etc.
 - [Halo Esports Wiki](https://halo-esports.fandom.com/wiki/Halo_Esports_Wiki) - Fandom wiki that's based on esports for Halo
 - [Halo Twitch Channel](https://www.twitch.tv/halo) - Halo related content on Twitch
 
 #### Discord
-- [r/Halo](https://discord.com/invite/0n33ymiyO2nnIp2B) - Discord channel for the r/halo subreddit
-- [CompetitiveHalo](https://discord.com/invite/PD74j7RDVf) - CompetitiveHalo Discord
+- [r/Halo](https://discord.com/invite/rhalo) - Discord channel for the r/halo subreddit
 
 #### Reddit
 - [Halo](https://www.reddit.com/r/halo/) - Main subreddit for Halo discussion
@@ -130,7 +121,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [GlobalOffensive](https://www.reddit.com/r/GlobalOffensive/) - General discussion
 
 #### Websites
-- [CS:GO](https://store.steampowered.com/app/730/CounterStrike_Global_Offensive/) - Latest version of Counterstrike
+- [Counter-Strike 2](https://store.steampowered.com/app/730/CounterStrike_2/) - Latest version of Counter-Strike, replaced CS:GO
 
 #### Discord
 
@@ -142,7 +133,6 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Competitiveoverwatch](https://www.reddit.com/r/Competitiveoverwatch/) - Discussion on how to improve
 
 #### Websites
-- [Overbuff](https://www.overbuff.com/) - Overwatch statistics
 
 ### Discord
 
@@ -154,7 +144,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [overwatch2](https://www.reddit.com/r/overwatch2/) - General discussion
 
 #### Websites
-- [Overwatch 2](https://playoverwatch.com/en-us/) - Next version of the popular shooter
+- [Overwatch 2](https://overwatch.blizzard.com/en-us/) - Next version of the popular shooter
 
 #### Discord
 - [Overwatch 2 OCE](https://discord.gg/kqE6XUaheR) - Overwatch 2 OCE
@@ -171,7 +161,6 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [League of Legends](https://www.leagueoflegends.com/en-au/) - MOBA
 
 #### Discord
-- [League of Legends OCE](https://discord.gg/7aDqFpt) - League of Legends OCE
 
 ### Rainbow 6
 
