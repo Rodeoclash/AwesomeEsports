@@ -14,6 +14,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [Vodon](https://www.vodon.app) - Website for uploading gameplay videos and getting comments on them
 - [FileYeet](https://www.fileyeet.io/) - File sharing tool that can be used to receive video files from players.
 - [Insights](https://insights.gg/) - Comment on VODs and capture footage
+- [Spectate Esports](https://spectateesports.live/) - Free site for watching esports replays and VODs across 13 games without spoilers
 - [SquadOV](https://www.squadov.gg/) - Platform to record, watch and share gaming moments with friends.
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
 
