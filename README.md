@@ -17,6 +17,7 @@ A curated list of [esports](https://en.wikipedia.org/wiki/Esports) related resou
 - [PRACC Recorder](https://pracc.com/recorder) - Stream footage of all players into one place, also records the streams
 - [Press Tab](https://presstab.gg) - Live scores, streams and prediction market prices for CS2, League of Legends, Valorant and Dota 2 matches, with free tournament pick'ems.
 - [ReflexTimer](https://reflextimer.com/) - Six free browser tests, including reaction time, aim and clicking speed, with personal records and shareable friend challenges.
+- [CS2Brief](https://cs2brief.org) - Counter-Strike 2 news, Valve Regional Standings rankings, match results, skin market prices and a free crosshair generator.
 
 ## Development tools
 - [Overwolf](https://www.overwolf.com/) - Platform for building in app tools. Can capture events out of games. Plagued with accusations of triggering cheat detection.
